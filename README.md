@@ -189,8 +189,8 @@ streamlit run app.py
 **Sethupathi Selvalingam**
 
 - GitHub: https://github.com/Sethupathi1105
-- LinkedIn: *(Add your LinkedIn profile URL here)*
-
+- LinkedIn: (https://www.linkedin.com/in/sethupathi-selvalingam/)
+- Dashboard: http://localhost:8503/
 ---
 
 # ⭐ Support
